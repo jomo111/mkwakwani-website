@@ -1,0 +1,169 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body{
+font-family: Arial,sans-serif;
+background-color: #f4f74;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:linear-gradient(135deg, #064420, #13834b);
+color: white;
+text-align:center;
+padding: 60px 20px;
+}
+
+headerh1{
+font-size: 30px;
+margin-bottom: 10px;
+}
+
+nav{
+background-color: #022d18;
+text-align: center;
+padding: 20px;
+position: sticky;
+top: 0;
+z-index: 100;
+}
+
+nav a{
+color: white;
+text-decoration: none;
+margin: 15px;
+font-weight: bold;
+font-size: 16px;
+transition: 0.3s;
+}
+
+nav a:hover{
+color: #fdd835;
+}
+
+section{
+padding: 50px 25px;
+text-align: center;
+margin: 25px auto;
+background-color: white;
+border-radius: 12px;
+max-width: 1100px
+box-shadow:0 4px 12px rgba(0,0,0,0.08);
+}
+
+section h2{
+color: #064420;
+font-size: 28px;
+margin-bottom: 25px;
+text-transform: uppercase;
+letter-spacing: 1px;
+}
+
+section p{
+max-width: 800px;
+margin: auto;
+}
+
+ul{
+display: inline-block;
+text-align: left;
+margin-top: 15px;
+}
+
+.welcome{
+background-color: #e5f3e9;
+padding: 100px 20px;
+text-align: center;
+border-radius: 0;
+}
+
+.welcome h2{
+color: #064420;
+font-size: 32px;
+margin-bottom: 20px;
+}
+
+.welcome p{
+font-size: 18px;
+max-width: 800px;
+margin: auto;
+line-height: 1.8;
+}
+
+footer{
+background-liner-gradient: (135deg, #022d18, #13834b);
+color: white;
+text-align: center;
+padding: 35px 20px;
+margin-top: 40px;
+font-size: 15px;
+}
+
+@media(max-widht:600px){
+nav a{
+display: inline-block;
+margin: 7px;
+font-size: 14px;
+}
+
+header h1{
+font-size:36px
+margin-bottom:15px;
+letter-spacing: 2px;
+}
+
+.main-image{
+width:80%;
+max-width: 700px;
+height: auto;
+display: block;
+margin: 25px auto;
+border-radius: 10px;
+}
+
+.gallery-container{
+display: :flex;
+justify-content: center;
+gap: 20px;
+flex-wrap: wrap;
+}
+
+.gallery-container img{
+width: 30%;
+min-width: 250px;
+object-fit: cover;
+border-radius: 12px;
+box-shadow: 0 4px 10px rgba(0,0,0.15);
+transition: transform 0.3s;
+}
+
+.gallery-container img:hover{
+transform: scale(1.04);
+}
+
+.result-card{
+background-color: #e5f3e9;
+padding: 25px;
+margin: 20px auto;
+border-radius: 10px;
+max-width: 600px;
+}
+
+.result-card a{
+display: inline-block;
+background-color: #064420;
+color: white;
+padding: 12px 20px;
+text-decoration: none;
+border-radius: 6px;
+margin-top: 10px;
+}
+
+.result-card a:hover{
+background-color: #13834b;
+}
+}
